@@ -4,9 +4,11 @@
 
 A source slot contains vacuum with probability 1 − ε and a delocalized signal photon with probability ε. The stations share a reference sent through independent pure-loss channels with equal power transmission η. They act locally within photon-number sectors and exchange classical records. Performance is the phase Fisher information per source slot, including vacuum and all losses.
 
+The table reports the leading coefficient, obtained by dividing the per-slot Fisher information by ε and taking ε to zero.
+
 | Reference | Exact limit or achieved result |
 | --- | --- |
-| One optical reference mode per station | Maximize `η^N h_N` over the initial photon count N, where `h_N` is the optimal lossless coefficient. |
+| One optical reference mode per station | Maximize <i>η</i><sup><i>N</i></sup> <i>h</i><sub><i>N</i></sub> over the initial photon count <i>N</i>, where <i>h</i><sub><i>N</i></sub> is the optimal lossless coefficient. |
 | Three bulk photons and two tag photons at η = 7/8 | The local receiver achieves **0.54692841**. The one-mode-per-station optimum is **0.52544193** over all initial photon counts. |
 | Three bulk photons and one tag photon at η = 7/8 | A tag at one station suffices for a coefficient of **0.54242920**. |
 | Near-perfect transmission in the one-mode-per-station model | The optimal photon count grows as the inverse cube root of −log η. The deficit in the leading coefficient scales as the two-thirds power of −log η. |
