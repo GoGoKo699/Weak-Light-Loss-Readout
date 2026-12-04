@@ -1,0 +1,22 @@
+# Weak-Light Loss Readout
+
+The problem is relative-phase estimation with an unheralded vacuum-plus-one-photon signal and an independently supplied optical reference. Two stations use local photon-number-invariant operations with classical communication. Reference links are independent equal pure-loss channels of power transmission eta. There is one signal slot per trial, and all records enter the Fisher information.
+
+## Scientific routes
+
+- Start with README.md and science/README.md for the results and reading order.
+- Consult science/model.md for the source, local measurements and resource boundaries.
+- Use science/two_mode_limit.md for the exact coefficient max_N eta^N h_N. The baseline has one reference mode per station and no other delivered shared quantum system. The loss-sector remainder is uniform in initial photon number.
+- Use science/high_transmission.md for the lossless Dirichlet asymptotic and the optimized photon-count law as eta approaches one.
+- Use science/tagged_receiver.md for the two-tag protocol, exact binomial expression and five-photon witness.
+- Use science/one_tag.md for the four-photon witness. The tag is supplied at one station and recovers a defined subset of loss records.
+- Use science/implementation.md for ideal local gates, a fixed-pulse witness and the false-acceptance model.
+- Use references/RELATED_WORK.md and references/references.bib for attributions and nearby measurement models.
+
+## Study and reproduce
+
+- learning/README.md bridges the selected Huang et al. review to the source model and uses a one-photon worked example.
+- learning/MILESTONES.md gives the 30 understanding targets in dependency order.
+- verification/README.md states the commands, output and evidence boundaries. Run `python3 verification/check_loss_readout.py` from the root.
+
+Interpret coefficients as per-slot phase Fisher information divided by epsilon in the weak-source limit at fixed eta. In the ideal tagged receivers the phase-dependent output bins used in the proof already have zero vacuum probability at finite epsilon. The mode separation compares the stated receiver classes. It does not optimize all multimode references or imply passive-linear-optics implementation.
