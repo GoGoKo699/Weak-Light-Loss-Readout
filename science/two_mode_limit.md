@@ -82,7 +82,7 @@ Write $`t_A=\ell_A/L`$ and $`t_B=\ell_B/L`$. For a given loss vector the weighte
 \sum_\ell\bigl[t_Bd_u(\ell)+t_Ad_v(\ell)\bigr].
 ```
 
-This also proves that $`V_q=0`$ forces $`C_q=0`$ in a lossy sector. Sum the weighted diagonals on the right over all count sectors at fixed $`L`$. Equal pure loss makes the total loss binomial, $`J\sim\operatorname{Bin}(N,1-\eta)`$, independently of the initial split $`(k,N-k)`$. Conditional on $`J=L`$ and split $`(k,N-k)`$, the expected fractions of losses at A and B are $`k/N`$ and $`(N-k)/N`$, because each subset of $`L`$ lost photons is equally likely. The $`u`$ term contributes the B fraction and the $`v`$ term the A fraction, giving total weighted mass $`\Pr(J=L)`$ after including the zero-coherence sectors. Restricting to $`q_A,q_B\ge1`$ can only decrease this sum. Since $`q_A+q_B=N+1-L`$, the total lossy-sector bound is
+This also proves that $`V_q=0`$ forces $`C_q=0`$ in a lossy sector. Sum the weighted diagonals on the right over all count sectors at fixed $`L`$. Equal pure loss makes the total loss binomial, $`J\sim\mathrm{Bin}(N,1-\eta)`$, independently of the initial split $`(k,N-k)`$. Conditional on $`J=L`$ and split $`(k,N-k)`$, the expected fractions of losses at A and B are $`k/N`$ and $`(N-k)/N`$, because each subset of $`L`$ lost photons is equally likely. The $`u`$ term contributes the B fraction and the $`v`$ term the A fraction, giving total weighted mass $`\Pr(J=L)`$ after including the zero-coherence sectors. Restricting to $`q_A,q_B\ge1`$ can only decrease this sum. Since $`q_A+q_B=N+1-L`$, the total lossy-sector bound is
 
 ```math
 \frac{\epsilon^2(1-\eta)}{\eta(1-\epsilon)}

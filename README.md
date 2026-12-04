@@ -2,14 +2,14 @@
 
 **Can two separated receivers measure the phase of an unheralded photon when their shared optical reference has lost photons?** With one reference mode per station, only trials in which the entire reference survives contribute to the leading Fisher information. Adding a dual-rail tag photon at each station restores phase information from trials that lose part of the reference.
 
-A source slot contains vacuum with probability $`1-\epsilon`$ and a delocalized signal photon with probability $`\epsilon`$. The stations share a reference sent through independent pure-loss channels with equal power transmission $`\eta`$. They act locally within photon-number sectors and exchange classical records. Performance is the phase Fisher information per source slot, including vacuum and all losses.
+A source slot contains vacuum with probability 1 − ε and a delocalized signal photon with probability ε. The stations share a reference sent through independent pure-loss channels with equal power transmission η. They act locally within photon-number sectors and exchange classical records. Performance is the phase Fisher information per source slot, including vacuum and all losses.
 
 | Reference | Exact limit or achieved result |
 | --- | --- |
-| One optical reference mode per station | The best leading coefficient of $`\epsilon`$ is $`\max_N \eta^N h_N`$, where $`h_N`$ is the optimal lossless coefficient with $`N`$ reference photons. |
-| Three bulk photons and two tag photons at $`\eta=7/8`$ | The local receiver achieves **0.54692841**. The one-mode-per-station optimum is **0.52544193** over all initial photon counts. |
-| Three bulk photons and one tag photon at $`\eta=7/8`$ | A tag at one station suffices for a coefficient of **0.54242920**. |
-| Near-perfect transmission in the one-mode-per-station model | The optimal photon count scales as $`(-\log\eta)^{-1/3}`$, and the leading coefficient approaches one with a deficit of order $`(-\log\eta)^{2/3}`$. |
+| One optical reference mode per station | Maximize `η^N h_N` over the initial photon count N, where `h_N` is the optimal lossless coefficient. |
+| Three bulk photons and two tag photons at η = 7/8 | The local receiver achieves **0.54692841**. The one-mode-per-station optimum is **0.52544193** over all initial photon counts. |
+| Three bulk photons and one tag photon at η = 7/8 | A tag at one station suffices for a coefficient of **0.54242920**. |
+| Near-perfect transmission in the one-mode-per-station model | The optimal photon count grows as the inverse cube root of −log η. The deficit in the leading coefficient scales as the two-thirds power of −log η. |
 
 At preparation each station coherently copies the parity of its bulk photon number to its tag. A detector combines that tag with its local signal occupation. The parity of the two records identifies an occupied source slot without recording which station received the signal. The tag preparation preserves the Schmidt coefficients of the shared bulk reference. The five-photon example counts tag losses and uses ideal local number-preserving controls.
 
