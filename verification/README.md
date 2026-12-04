@@ -34,4 +34,6 @@ The checker lists all sixteen masks in order $`A_1,A_2,B_1,B_2`$, where 1 denote
 | Two independent Bell tags | $`3871/4096`$ | $`2947399/4194304`$, approximately $`0.7027146816`$ |
 | One Bell pair per opposite-arm connection | $`3969/4096`$ | $`2968665/4194304`$, approximately $`0.7077848911`$ |
 
-The checker also tests two dual-rail tags under opposite-arm pair survival. The repetition tag leaks the signal arm to the loss environment. The four-qubit W tag has a vacuum-free and phase-coherent record with conditional probability $`1/4`$ for either signal arm. The [auxiliary-threshold proof](../science/auxiliary-threshold.md) gives the asymptotic bounds.
+The checker also tests two dual-rail encodings under opposite-arm pair survival. For the repetition tag, a vacuum-free readout leaves orthogonal loss-environment states for the two signal locations. The four-qubit W tag has a vacuum-free and phase-coherent record with conditional probability $`1/4`$ for either signal arm. The [auxiliary-threshold proof](../science/auxiliary-threshold.md) gives the asymptotic bounds.
+
+Run `python3 verification/verify_auxiliary_converse.py` to reconstruct the deep-loss vacuum constraints for coherent multimode amplitudes and check examples at the boundaries of the lemma. This finite regression tests the triangular step. The asymptotic converse follows from the proof.
