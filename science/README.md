@@ -7,6 +7,7 @@ We study a two-station interferometer receiving vacuum in most slots and a deloc
 | What inputs, trials and receiver operations count? | [Model and Fisher information](model.md) |
 | Can a better decoder or more photons remove the ambiguity with one reference mode per station? | [Exact two-mode limit](two_mode_limit.md) |
 | Can a reference preserve phase information in records with bulk photon losses? | [Tagged receiver and exact five-photon separation](tagged_receiver.md) |
+| How many auxiliary photons restore the single-signal benchmark at fixed loss? | [Sharp threshold and all 16 erasure masks](auxiliary-threshold.md) |
 | How much can a single tag recover? | [Four-photon separation with a tag at one station](one_tag.md) |
 | How should a two-mode reference grow as transmission approaches one? | [High-transmission law](high_transmission.md) |
 | Which local operations implement the receiver and how does leakage affect its information? | [Implementation and imperfections](implementation.md) |

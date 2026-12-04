@@ -1,6 +1,8 @@
 # From weak-light interferometry to a loss-tolerant reference
 
-Start with Huang et al., *Quantum-enabled optical large-baseline interferometry: applications, protocols and feasibility*, [arXiv:2505.04765v3](https://arxiv.org/abs/2505.04765v3). The [30 milestones](MILESTONES.md) connect the background in the review to the proofs in this repository.
+Start with Bartlett, Rudolph, and Spekkens, *Reference frames, superselection rules, and quantum information*, [Rev. Mod. Phys. 79, 555 (2007)](https://doi.org/10.1103/RevModPhys.79.555). The [reference-frame bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) uses §§II.B–II.C, III.C, IV.A.1 and VI.D to connect local photon-number symmetry to the two receiver tasks. Follow the [30 milestones](MILESTONES.md) from the model through the auxiliary-photon threshold.
+
+For the optical-interferometry setting, read Huang et al., *Quantum-enabled optical large-baseline interferometry: applications, protocols and feasibility*. [arXiv:2505.04765v3](https://arxiv.org/abs/2505.04765v3)
 
 | Read in the review | Carry forward |
 | --- | --- |
@@ -25,3 +27,5 @@ Before transmission, copy the parity of the initial local bulk count into a one-
 The sum of the two labels is even for a one-photon source and odd for vacuum in this example. The receiver can therefore identify the occupied-source records without learning the side of arrival. Its interference measurement acts on the two local alternatives left within each label. The [two-tag derivation](../science/tagged_receiver.md) calculates the weighted information across surviving bulk counts. The [one-tag derivation](../science/one_tag.md) shows which losses can be recovered with a tag on only one side.
 
 The phase-slope calculation is local to a chosen quadrature. The [implementation notes](../science/implementation.md) describe which number-preserving gates can produce it and how leakage affects the information. Use the [finite checks](../verification/README.md) after tracing the record by hand.
+
+To approach unit Fisher coefficient at fixed transmission, use the [auxiliary-threshold analysis](../science/auxiliary-threshold.md). It gives the bulk reference's $`1/N`$ loss penalty and the additional probability that the receiver cannot produce an occupancy record.

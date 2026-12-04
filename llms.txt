@@ -9,14 +9,15 @@ The problem is relative-phase estimation with an unheralded vacuum-plus-one-phot
 - Use science/two_mode_limit.md for the exact coefficient max_N eta^N h_N. The baseline has one reference mode per station and no other delivered shared quantum system. The loss-sector remainder is uniform in initial photon number.
 - Use science/high_transmission.md for the lossless Dirichlet asymptotic and the optimized photon-count law as eta approaches one.
 - Use science/tagged_receiver.md for the two-tag protocol, exact binomial expression and five-photon witness.
+- Use science/auxiliary-threshold.md for the sharp auxiliary photon coefficient, complete bipartite Bell tags, crossed erasures and the converse for coherent allocations.
 - Use science/one_tag.md for the four-photon witness. The tag is supplied at one station and recovers a defined subset of loss records.
 - Use science/implementation.md for ideal local gates, a fixed-pulse witness and the false-acceptance model.
 - Use references/RELATED_WORK.md and references/references.bib for attributions and nearby measurement models.
 
 ## Study and reproduce
 
-- learning/README.md bridges the selected Huang et al. review to the source model and uses a one-photon worked example.
+- learning/README.md bridges the Bartlett–Rudolph–Spekkens review to the source model and uses a one-photon worked example.
 - learning/MILESTONES.md gives the 30 understanding targets in dependency order.
-- verification/README.md states the commands, output and evidence boundaries. Run `python3 verification/check_loss_readout.py` from the root.
+- verification/README.md states the commands, output and evidence boundaries. Run `python3 verification/check_loss_readout.py`, `python3 verification/verify_tag_masks.py`, and `python3 verification/verify_auxiliary_converse.py` from the root.
 
-Interpret coefficients as per-slot phase Fisher information divided by epsilon in the weak-source limit at fixed eta. In the ideal tagged receivers the phase-dependent output bins used in the proof already have zero vacuum probability at finite epsilon. The mode separation compares the stated receiver classes. It does not optimize all multimode references or imply passive-linear-optics implementation.
+Interpret coefficients as per-slot phase Fisher information divided by epsilon in the weak-source limit at fixed eta. In the ideal tagged receivers the phase-dependent output bins used in the proof already have zero vacuum probability at finite epsilon. The sharp threshold optimizes finite optical architectures with one bulk mode per arm, exactly R auxiliary photons and R=O(log N). Auxiliary mode counts can grow with N. Both asymptotic and finite tag readouts assume ideal number-invariant local controls.
