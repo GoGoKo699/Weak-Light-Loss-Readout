@@ -1,6 +1,6 @@
 # Learning milestones
 
-Twelve milestones establish the optical and statistical model. The remaining eighteen follow the proof of the limit, the tagged receiver and the comparison of their resources. Each row gives a question and the reasoning needed to answer it.
+Twelve milestones establish the optical and statistical model. The remaining eighteen follow the two-mode limit, the tagged receivers and the sharp auxiliary-photon threshold.
 
 ## Background and preliminaries
 
@@ -11,10 +11,10 @@ Twelve milestones establish the optical and statistical model. The remaining eig
 | M03 | What does a phase measurement estimate? | Connect the change of a detector distribution to Fisher information per attempted slot. | M01–M02 | [Model](../science/model.md) |
 | M04 | How do power transmission and number loss differ? | Relate individual survival to binomial photon loss and distinguish amplitudes from probabilities. | M02 | [Model](../science/model.md) |
 | M05 | Which amplitudes can still interfere after loss? | Trace out the environment and identify why the two histories must share an environment record. | M01, M04 | [Model](../science/model.md) |
-| M06 | What can a station measure without a local optical phase standard? | Decompose a signal and its reference into fixed total-number sectors. | M01, M05 | [Model](../science/model.md) |
+| M06 | What can a station measure without a local optical phase standard? | Average over independent local phase rotations and identify the coherences retained inside fixed total-number sectors. | M01, M05 | [Reference-frame bridge, §§II.B–II.C and III.C](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) and [model](../science/model.md) |
 | M07 | Why do adjacent reference occupations matter? | Balance the local charge change between a photon at A and a photon at B. | M05–M06 | [Two-mode limit](../science/two_mode_limit.md) |
 | M08 | How can local records reveal a nonlocal phase? | Compute the slope of an output parity measurement in a two-branch block at quadrature. | M03, M07 | [Two-mode limit](../science/two_mode_limit.md) |
-| M09 | What is counted as a shared resource? | Track initial photons, transmitted modes and shared entanglement through preparation and loss. | M04, M06 | [Model](../science/model.md) |
+| M09 | What is counted as a shared resource? | Track initial photons, transmitted modes and shared entanglement through preparation and loss. | M04, M06 | [Reference-frame bridge, §§IV.A.1 and VI.D](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) and [model](../science/model.md) |
 | M10 | What constrains a local effect's off-diagonal entry? | Use the partial transpose to turn the coherence entry into a two-by-two positivity bound. | M06, M08 | [Review, Sec. VI.1](https://arxiv.org/html/2505.04765v3#S6.SS1) and [Tsang](https://arxiv.org/abs/1108.1829) |
 | M11 | How can an event have a phase slope and little usable information? | Compare the probability denominators for a vacuum-contaminated event and a vacuum-free event. | M02–M03, M10 | [Bridge](README.md) |
 | M12 | Which information must a photon herald leave hidden? | Explain why an occupancy record may reveal that a photon arrived while preserving uncertainty about the station. | M07–M11 | [Review, Sec. VI.5](https://arxiv.org/html/2505.04765v3#S6.SS5) |
@@ -38,6 +38,6 @@ Twelve milestones establish the optical and statistical model. The remaining eig
 | M25 | How much information survives in each accepted block? | Condition the binomial reference on surviving bulk count and evaluate the local quadrature information. | M18, M24 | [Tagged receiver](../science/tagged_receiver.md) |
 | M26 | What changes when only one station has a tag? | Learn which loss pattern its bit identifies and which total-count records stay free of vacuum. | M17, M23–M24 | [One tag](../science/one_tag.md) |
 | M27 | What has to be implemented locally? | Translate the parity copy and quadrature into number-preserving gates and assess the fixed-pulse alternative. | M08, M23, M25 | [Implementation](../science/implementation.md) |
-| M28 | How sensitive is the comparison to false acceptance? | Evaluate dilution by vacuum leakage and distinguish fixed leakage from leakage on the scale of the source brightness. | M11, M24, M27 | [Implementation](../science/implementation.md) |
-| M29 | What do the finite examples establish? | Reconstruct the likelihoods with all records and compare both tagged encodings to the optimized two-mode limit. | M19, M25–M28 | [Verification](../verification/README.md) |
-| M30 | What is the resource-level conclusion? | Explain why a mode carrying photon-number parity can be more useful than more photons in the same modes and identify the assumptions that support the comparison. | M19, M21–M29 | [Science overview](../science/README.md) |
+| M28 | How can a herald lose information? | Evaluate vacuum dilution, then trace out the erased legs of a four-photon repetition tag and identify the which-arm record they can carry. | M05, M11, M24, M27 | [Implementation](../science/implementation.md) and [reference-frame bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) |
+| M29 | What do all sixteen erasure masks contribute? | Compare two independent Bell pairs with the tag that connects every opposite-arm pair of photons. Include the no-bulk-loss fallback when no tag pair is usable. | M19, M25–M28 | [Auxiliary threshold](../science/auxiliary-threshold.md) and [verification](../verification/README.md) |
+| M30 | How many auxiliary photons preserve the sharp Fisher deficit? | Balance the probability of erasing an arm's entire tag against the bulk deficit. Follow the local vacuum-support argument that forces the logarithmic coefficient even with coherent launch allocations. | M09, M13, M19, M28–M29 | [Auxiliary threshold](../science/auxiliary-threshold.md) |

@@ -15,6 +15,8 @@ The table reports the leading coefficient, obtained by dividing the per-slot Fis
 
 At preparation each station coherently copies the parity of its bulk photon number to its tag. A detector combines that tag with its local signal occupation. The parity of the two records identifies an occupied source slot without recording which station received the signal. The tag preparation preserves the Schmidt coefficients of the shared bulk reference. The five-photon example counts tag losses and uses ideal local number-preserving controls.
 
+With an auxiliary photon budget of logarithmic size, a correlated tag recovers the same leading phase precision as a receiver given the single-signal flag. At fixed transmission η, the sharp coefficient of log N in the auxiliary count is 2/log[1/(1−η)]. The tag accepts a surviving photon on each arm, including the two crossed masks missed by independent Bell pairs. The matching converse permits coherent auxiliary arm allocations. [Loss-Limited Quantum Phase Reference](https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference) supplies the heralded bulk benchmark.
+
 ## Science
 
 | Question | Reading route |
@@ -22,10 +24,11 @@ At preparation each station coherently copies the parity of its bulk photon numb
 | What is supplied and what counts as a trial? | [Source, loss and measurement model](science/model.md) |
 | Why can increasing the photon count fail? | [Exact two-mode limit](science/two_mode_limit.md) and [high-transmission law](science/high_transmission.md) |
 | How do tags restore the phase information? | [Two tags](science/tagged_receiver.md) and [one tag](science/one_tag.md) |
+| How many auxiliary photons recover the heralded precision? | [Sharp auxiliary threshold and all 16 erasure masks](science/auxiliary-threshold.md) |
 | What local controls and detector accuracy are needed? | [Receiver implementation](science/implementation.md) |
 | Which results come from earlier work? | [Related work](references/RELATED_WORK.md) |
 
-See the [science overview](science/README.md) for the connected argument. The [learning route](learning/README.md) uses Huang et al.'s review of optical long-baseline interferometry and follows the [30 milestones](learning/MILESTONES.md) into the new proofs. The [LLM reading guide](llms.txt) maps questions to the authoritative files.
+See the [science overview](science/README.md) for the connected argument. The [learning route](learning/README.md) uses Bartlett, Rudolph, and Spekkens' review of reference frames and superselection rules and follows the [30 milestones](learning/MILESTONES.md) into the new proofs. The [LLM reading guide](llms.txt) maps questions to the authoritative files.
 
 ## Reproduce the checks
 
@@ -33,6 +36,8 @@ With Python 3.10 or later, run from the repository root.
 
 ```sh
 python3 verification/check_loss_readout.py
+python3 verification/verify_tag_masks.py
+python3 verification/verify_auxiliary_converse.py
 ```
 
 The [verification guide](verification/README.md) describes the finite loss-channel and resource comparisons.
